@@ -1,0 +1,25 @@
+{
+    "$schema": "http://json-schema.org/draft-04/schema#",
+    "title": "OutputSchema",
+    "description": "Output schema for BirthdayTransform API",
+    "type": "object",
+    "properties": {
+        "Output": {
+            "description": "Name in uppercase",
+            "type": "string"
+        },
+        "Day": {
+            "description": "Day of birth",
+            "type": "string"
+        },
+        "Month": {
+            "description": "Month of birth",
+            "type": "string"
+        },
+        "Year": {
+            "description": "Year of birth",
+            "type": "string"
+        }
+    },
+    "required": ["Output", "Day", "Month", "Year"]
+}
